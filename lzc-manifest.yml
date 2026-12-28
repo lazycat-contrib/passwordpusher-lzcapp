@@ -8,8 +8,8 @@ application:
       backend: http://pwpush:5100/
 services:
   pwpush:
-    # upstream: pglombardo/pwpush:2.20.4
-    image: registry.lazycat.cloud/czyt/pglombardo/pwpush:6b60f077efc46b1d
+    # upstream: pglombardo/pwpush:2.20.5
+    image: registry.lazycat.cloud/czyt/pglombardo/pwpush:c9ad90ed773efc64
     environment:
       - DATABASE_URL=sqlite3:///opt/PasswordPusher/data/pwpush.sqlite3
     binds:
